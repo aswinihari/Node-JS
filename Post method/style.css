@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100%;
+    position: relative;
+}
+nav{
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1em;
+}
+nav .links{
+    display: flex;
+    align-items: center;
+    gap: 2em;
+}
+footer{
+    height: 75px;
+    position: absolute;
+    bottom: 0%;
+    left: 0;
+    width: 100%;
+    background-color: cadetblue;
+    text-align: center;
+    align-content: center;
+}
+.hero{
+    height: calc(100%-150px);
+}
+.hero img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.form-container{
+    /* background-color: darkcyan; */
+    width: 100 px;
+    margin: auto;
+}
+.form-container form{
+display: flex;
+flex-direction: column;
+gap: 1em;
+}
+form input,button{
+padding: 1em;
+width: 300px;
+}
